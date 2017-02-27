@@ -1,3 +1,9 @@
+## Framing
+You need to able to read documentation that uses callback signatures even when promises are available. 
+Looking ahead to: Mongoose documentation doesn't use promises, but we use the promisified versions
+
+Working in legacy code or without the tooling that GA provides, you may have to learn how do this.
+
 Node does not promisify things,
 Create promisifying template on the board. 
 ```js
@@ -10,7 +16,6 @@ new Promise((resolve, reject) => {
 });
 ```
 
-Looking ahead to: Mongoose documentation doesn't use promises, but we use the promisified versions
 
 Steps:
 Use the method that takes the callback.
