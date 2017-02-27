@@ -6,6 +6,7 @@ Working in legacy code or without the tooling that GA provides, you may have to 
 Emphasize that what we want to learn is the **pattern** of how to promisify things.
 
 ## General Notes
+Have promise MDN docs open - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
 Node does not promisify things,
 Create promisifying template on the board. 
 ```js
