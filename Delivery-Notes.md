@@ -1,6 +1,6 @@
 Node does not promisify things,
 Create promisifying template on the board. 
-```
+```js
 new Promise((resolve, reject) => { 
     if (false) {
       reject(error);
